@@ -75,12 +75,38 @@ function formatPrice(price: number) {
   }).format(price);
 }
 
+type Cart = Record<Product["id"], number>;
+
+const CART_KEY = "demo-cart";
+const MAX_QUANTITY = 9;
+const defaultCart: Cart = { lager: 1, aperitif: 0, mint: 0 };
+
+// The shopper leaves the page for MitID, so the cart is kept in the tab.
+function loadCart(): Cart {
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(CART_KEY) ?? "null");
+    const cart = { ...defaultCart };
+    for (const { id } of products) {
+      const quantity = saved?.[id];
+      if (!Number.isInteger(quantity)) return defaultCart;
+      cart[id] = Math.max(0, Math.min(MAX_QUANTITY, quantity));
+    }
+    return cart;
+  } catch {
+    return defaultCart;
+  }
+}
+
+function saveCart(cart: Cart) {
+  try {
+    sessionStorage.setItem(CART_KEY, JSON.stringify(cart));
+  } catch {
+    // Without storage the cart only lasts until the page is left.
+  }
+}
+
 export default function Home() {
-  const [cart, setCart] = useState<Record<Product["id"], number>>({
-    lager: 1,
-    aperitif: 0,
-    mint: 0,
-  });
+  const [cart, setCart] = useState<Cart>(loadCart);
   const [mode, setMode] = useState<"redirect" | "popup">("redirect");
   const [verifiedAge, setVerifiedAge] = useState<number | null>(null);
   const [loading, setLoading] = useState(false);
@@ -119,6 +145,7 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
+    saveCart(cart);
     setOrderComplete(false);
     setErrorMessage("");
   }, [cart]);
@@ -126,7 +153,7 @@ export default function Home() {
   const updateQuantity = (id: Product["id"], delta: number) => {
     setCart((current) => ({
       ...current,
-      [id]: Math.max(0, Math.min(9, current[id] + delta)),
+      [id]: Math.max(0, Math.min(MAX_QUANTITY, current[id] + delta)),
     }));
   };
 
