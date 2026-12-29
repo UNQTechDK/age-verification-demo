@@ -469,15 +469,13 @@ export default function Home() {
                       height="198"
                       aria-hidden="true"
                     />
-                    <span translate="no">
-                      {loading
-                        ? "Åbner…"
-                        : requiredAge
-                          ? `Bekræft ${requiredAge}+ med MitID`
-                          : "Læg en vare i kurven"}
-                    </span>
+                    {/* With the logo, only MitID's listed texts are allowed. */}
+                    <span translate="no">Bekræft med MitID</span>
                   </button>
                 )}
+                <span className="sr-only" role="status" aria-live="polite">
+                  {loading ? "MitID åbner" : ""}
+                </span>
               </>
             )}
 
