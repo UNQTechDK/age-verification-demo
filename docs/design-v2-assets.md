@@ -1,6 +1,6 @@
 # Storefront design v2
 
-The UNQVerify logo in `public/unqverify-logo.png` is an unchanged copy of the existing brand asset from `age-verify-app/public/logo.png`.
+The Aldersverificering.dk logo in `public/logo.svg` is an unchanged copy of `age-verify-app/public/logo.svg`. `public/og-demo.png` is that logo on a white 1280 x 720 background.
 
 `public/demo-catalog-v2.webp` was generated with the built-in image generation tool, then encoded as WebP at quality 85. The three equal panels are displayed using CSS background positions in product cards and basket thumbnails. The existing hero photograph is retained.
 

@@ -98,7 +98,7 @@ a {
   text-decoration: none;
 }
 .demo-brand img {
-  width: 164px;
+  width: 224px;
   height: auto;
 }
 .demo-brand__label {
@@ -730,7 +730,7 @@ a {
   padding-block: 52px;
 }
 .demo-footer__logo {
-  width: 156px;
+  width: 212px;
   height: auto;
   margin-bottom: 24px;
 }
@@ -935,7 +935,7 @@ a {
     padding-inline: 8px;
   }
   .demo-brand img {
-    width: 143px;
+    width: 200px;
   }
   .demo-header__inner {
     padding-top: 12px;

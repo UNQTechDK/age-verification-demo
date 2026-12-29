@@ -1,6 +1,6 @@
-# NORDHANDEL – UNQVerify demobutik
+# NORDHANDEL – Aldersverificering.dk demobutik
 
-> En fungerende referencebutik, der demonstrerer produktbaseret alderskontrol med UNQVerify npm-pakken og MitID-test.
+> En fungerende referencebutik, der demonstrerer produktbaseret alderskontrol med npm-pakken fra Aldersverificering.dk og MitID-test.
 
 ## Hvad demoen viser
 
@@ -17,6 +17,6 @@
 - Teknisk konsol: [SDK-demo](https://demo.aldersverificering.dk/developer)
 - Dokumentation: [Kom godt i gang](https://www.aldersverificering.dk/docs/getting-started)
 - Kildekode: [GitHub](https://github.com/UNQTechDK/age-verification-demo)
-- Produkt: [UNQVerify](https://www.aldersverificering.dk/)
+- Produkt: [Aldersverificering.dk](https://www.aldersverificering.dk/)
 
 Alle produkter og butiksnavnet NORDHANDEL er fiktive og bruges kun til demonstration.

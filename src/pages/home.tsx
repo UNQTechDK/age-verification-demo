@@ -544,7 +544,7 @@ export default function Home() {
             <p className="store-eyebrow">FRA DEMOBUTIK TIL DIN WEBSHOP</p>
             <h2 id="signup-heading">Samme alderskontrol. Din egen webshop.</h2>
             <p className="store-signup__description">
-              Opret en gratis testkonto, og prøv UNQVerify i dit eget setup.
+              Opret en gratis testkonto, og prøv Aldersverificering.dk i dit eget setup.
               Vælg WooCommerce-plugin, JavaScript SDK eller API.
             </p>
           </div>

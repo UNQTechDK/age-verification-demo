@@ -10,16 +10,16 @@ export default function Layout() {
       </a>
       <header className="demo-header">
         <div className="demo-announcement">
-          En demobutik fra UNQVerify <span aria-hidden="true">·</span> Prøv
+          En demobutik fra Aldersverificering.dk <span aria-hidden="true">·</span> Prøv
           alderskontrol med MitID
         </div>
         <div className="store-shell demo-header__inner">
-          <Link className="demo-brand" to="/" aria-label="UNQVerify demobutik">
+          <Link className="demo-brand" to="/" aria-label="Aldersverificering.dk demobutik">
             <img
-              src="/unqverify-logo.png"
-              alt="UNQVerify"
-              width="1069"
-              height="231"
+              src="/logo.svg"
+              alt="Aldersverificering.dk"
+              width="1158"
+              height="145"
             />
             <span className="demo-brand__label">DEMOBUTIK</span>
           </Link>
@@ -68,14 +68,14 @@ export default function Layout() {
           <div>
             <img
               className="demo-footer__logo"
-              src="/unqverify-logo.png"
-              alt="UNQVerify"
-              width="1069"
-              height="231"
+              src="/logo.svg"
+              alt="Aldersverificering.dk"
+              width="1158"
+              height="145"
             />
             <p className="demo-footer__brand">NORDHANDEL</p>
             <p>
-              En fungerende referencebutik bygget med UNQVerify og MitID-test.
+              En fungerende referencebutik bygget med Aldersverificering.dk og MitID-test.
             </p>
           </div>
           <div>

@@ -1,8 +1,8 @@
-# NORDHANDEL – UNQVerify reference storefront
+# NORDHANDEL – Aldersverificering.dk reference storefront
 
 An interactive reference storefront built with the [@unqtech/age-verification-mitid](https://www.npmjs.com/package/@unqtech/age-verification-mitid) SDK.
 
-The storefront calculates the highest age requirement in a fictional shopping cart and passes either `16` or `18` to the UNQVerify SDK. It demonstrates redirect and popup verification with MitID test credentials. No orders or payments are created.
+The storefront calculates the highest age requirement in a fictional shopping cart and passes either `16` or `18` to the SDK. It demonstrates redirect and popup verification with MitID test credentials. No orders or payments are created.
 
 > 🔐 Want to verify user age in your own app or webshop?  
 > 👉 [Buy a subscription at aldersverificering.dk](https://www.aldersverificering.dk/)

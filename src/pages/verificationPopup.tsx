@@ -11,7 +11,7 @@ export default function VerifyPopup() {
   };
 
   useEffect(() => {
-    document.title = "Verifying – UNQVerify";
+    document.title = "Verifying – Aldersverificering.dk";
   }, []);
 
   useEffect(() => {
