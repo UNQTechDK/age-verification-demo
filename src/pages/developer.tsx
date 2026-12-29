@@ -18,10 +18,10 @@ export default function Developer() {
   const [mode, setMode] = useState<"redirect" | "popup">("redirect");
 
   useEffect(() => {
-    document.title = "SDK-konsol – UNQVerify demobutik";
+    document.title = "SDK-konsol – Aldersverificering.dk demobutik";
     setVerified(isVerified());
     return () => {
-      document.title = "NORDHANDEL – UNQVerify demobutik med MitID";
+      document.title = "NORDHANDEL – Aldersverificering.dk demobutik med MitID";
     };
   }, []);
 
@@ -145,8 +145,8 @@ export default function Developer() {
     <main id="main-content">
       <section className="flex flex-col items-center justify-center bg-white dark:bg-black text-blue-500 dark:text-green-400 p-6 font-mono transition-colors">
         <div className="w-full max-w-2xl bg-white dark:bg-[#0d0d0d] border border-violet-700 dark:border-green-500 p-6 rounded shadow-lg space-y-6">
-          <h1 className="text-2xl text-blue-500 dark:text-green-300 tracking-widest text-center">
-            ░░ UNQVerify Demo ░░
+          <h1 className="text-base sm:text-2xl text-blue-500 dark:text-green-300 sm:tracking-widest text-center">
+            ░░ Aldersverificering.dk Demo ░░
           </h1>
 
           <div className="bg-amber-50 dark:bg-amber-900/20 border-2 border-amber-400 dark:border-amber-600 rounded p-4 space-y-2">

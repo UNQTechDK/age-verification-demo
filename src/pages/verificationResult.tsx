@@ -7,9 +7,9 @@ export default function VerificationResult() {
   >("verifying");
 
   useEffect(() => {
-    document.title = "Verifying Identity – UNQVerify";
+    document.title = "Verifying Identity – Aldersverificering.dk";
     return () => {
-      document.title = "UNQVerify – MitID Age Verification SDK Demo";
+      document.title = "Aldersverificering.dk – MitID Age Verification SDK Demo";
     };
   }, []);
 
